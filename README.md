@@ -2,9 +2,9 @@
 
 ### Computer Science Student · Software Developer · Unity Game Developer
 
-I build software and interactive experiences, with a focus on clean problem-solving, practical engineering, and game development. My work spans **Unity and C#**, alongside **Java, C++, and Python**.
+I build software and interactive experiences, with a focus on practical engineering, problem-solving, and game development. My work spans **Unity and C#**, alongside **Java, C++, and Python**.
 
-I enjoy taking ideas from concept to implementation—whether that's developing gameplay systems, experimenting with software architecture, or building projects that strengthen my understanding of how things work.
+I enjoy taking ideas from concept to implementation—from gameplay mechanics and interactive systems to applications that support real-world workflows.
 
 ---
 
@@ -19,20 +19,33 @@ I enjoy taking ideas from concept to implementation—whether that's developing 
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-## Focus Areas
+## Featured Projects
 
-- **Game Development:** Building games and interactive experiences with Unity and C#.
-- **Software Development:** Designing and implementing projects across multiple programming languages.
-- **Programming Fundamentals:** Object-oriented programming, data structures, algorithms, and problem-solving.
-- **Continuous Improvement:** Refining code quality, learning new tools, and exploring better engineering approaches.
+### 🎮 Game Development
 
-## Selected Work
+| Project | Overview |
+| --- | --- |
+| **Match-3 Puzzle Game** | A puzzle game inspired by titles such as Candy Crush, built around matching gameplay and level-based progression. |
+| **Cat Escape** | An escape-style game featuring a cat protagonist and gameplay built around navigating challenges. |
+| **Unity Game Projects** | A collection of interactive game experiments and prototypes developed with Unity and C#. |
 
-I’ve built projects across game development and general programming. I’m using this profile to document that work, share implementations, and showcase what I’m building.
+### 🧩 Software Applications
 
-*Explore the repositories below for project details and source code.*
+| Project | Overview |
+| --- | --- |
+| **Restaurant Management System** | An application designed to support restaurant operations and management workflows. |
+| **Order Taking System** | An application focused on capturing and managing customer orders as part of an order-processing workflow. |
 
-## GitHub
+*Project descriptions are high-level summaries. Individual repositories will include implementation details, screenshots, setup instructions, and the technologies used.*
+
+## Engineering Interests
+
+- **Game Development:** Gameplay systems, interactive mechanics, and Unity development.
+- **Application Development:** Building practical software for structured workflows.
+- **Programming:** C#, Java, C++, Python, object-oriented programming, and problem-solving.
+- **Software Engineering:** Writing maintainable code and improving project structure.
+
+## GitHub Overview
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=MAAK456&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub statistics" />
