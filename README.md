@@ -1,4 +1,4 @@
-# Aarish Ali Khan
+# Muhammad Aarish Ali Khan
 
 ### Computer Science Student · Software Developer · Unity Game Developer
 
