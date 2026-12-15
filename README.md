@@ -23,20 +23,19 @@ I enjoy taking ideas from concept to implementation—from gameplay mechanics an
 
 ### 🎮 Game Development
 
-| Project | Overview |
-| --- | --- |
-| **Match-3 Puzzle Game** | A puzzle game inspired by titles such as Candy Crush, built around matching gameplay and level-based progression. |
-| **Cat Escape** | An escape-style game featuring a cat protagonist and gameplay built around navigating challenges. |
-| **Unity Game Projects** | A collection of interactive game experiments and prototypes developed with Unity and C#. |
+| Project | Technology | Overview |
+| --- | --- | --- |
+| [Match-3 Puzzle Game](projects/match3/) | Unity · C# | Match-three puzzle prototype with board logic, matching, cascades, scoring, and moves. |
+| [Cat Escape](projects/cat-escape/) | Unity · C# | 2D platform-puzzle foundation with movement, jumping, hazards, respawn, and exit triggers. |
 
 ### 🧩 Software Applications
 
-| Project | Overview |
-| --- | --- |
-| **Restaurant Management System** | An application designed to support restaurant operations and management workflows. |
-| **Order Taking System** | An application focused on capturing and managing customer orders as part of an order-processing workflow. |
+| Project | Technology | Overview |
+| --- | --- | --- |
+| [Restaurant Management System](projects/restaurant-management/) | Python · SQLite | Menu, table availability, orders, billing, and persistent records. |
+| [Order Taking System](projects/order-taking/) | Python · SQLite | Customer orders, line items, fulfilment statuses, and receipts. |
 
-*Project descriptions are high-level summaries. Individual repositories will include implementation details, screenshots, setup instructions, and the technologies used.*
+Each project folder includes source code and setup notes. The Unity projects provide gameplay foundations that need Unity scenes, prefabs, art assets, and playtesting to become complete packaged games.
 
 ## Engineering Interests
 
