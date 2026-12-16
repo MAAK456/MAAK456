@@ -1,58 +1,98 @@
-# Muhammad Aarish Ali Khan
+<!--
+  Profile README for github.com/MAAK456
+  Keep the skills list honest: technologies shown are represented in projects
+  or are part of my current development toolkit.
+-->
 
-### Computer Science Student · Software Developer · Unity Game Developer
+<div align="center">
 
-I build software and interactive experiences, with a focus on practical engineering, problem-solving, and game development. My work spans **Unity and C#**, alongside **Java, C++, and Python**.
+# Hi, I'm Aarish 👋
 
-I enjoy taking ideas from concept to implementation—from gameplay mechanics and interactive systems to applications that support real-world workflows.
+### Software Developer · Unity Game Developer · Computer Science Student
+
+I build practical applications and interactive game experiences with **C#, Unity, Java, C++, and Python**.  
+I enjoy learning by building — from gameplay mechanics to tools that solve everyday problems.
+
+[![GitHub](https://img.shields.io/badge/GitHub-MAAK456-181717?style=for-the-badge&logo=github)](https://github.com/MAAK456)
+
+</div>
 
 ---
 
-## Technical Stack
+## About Me
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C plus plus" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+- 🎮 Developing 2D game ideas and gameplay systems with **Unity and C#**.
+- 💻 Building applications such as restaurant workflows, order systems, and student record tools.
+- 🧠 Interested in object-oriented programming, problem-solving, and software engineering.
+- 🌱 Expanding my skills in web development and writing cleaner, more maintainable code.
+
+## Languages & Technologies
+
+<div align="center">
+
+![C Sharp](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
+
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 
 ## Featured Projects
 
 ### 🎮 Game Development
 
-| Project | Technology | Overview |
+| Project | Stack | What it includes |
 | --- | --- | --- |
-| [Match-3 Puzzle Game](projects/match3/) | Unity · C# | Match-three puzzle prototype with board logic, matching, cascades, scoring, and moves. |
-| [Cat Escape](projects/cat-escape/) | Unity · C# | 2D platform-puzzle foundation with movement, jumping, hazards, respawn, and exit triggers. |
+| [Match-3 Puzzle Game](projects/match3/) | Unity · C# | Match detection, board logic, scoring, and puzzle mechanics. |
+| [Cat Escape](projects/cat-escape/) | Unity · C# | 2D character movement, jumping, hazards, and level-exit logic. |
 
-### 🧩 Software Applications
+### 🛠️ Software & Applications
 
-| Project | Technology | Overview |
+| Project | Stack | What it includes |
 | --- | --- | --- |
-| [Restaurant Management System](projects/restaurant-management/) | Python · SQLite | Menu, table availability, orders, billing, and persistent records. |
-| [Order Taking System](projects/order-taking/) | Python · SQLite | Customer orders, line items, fulfilment statuses, and receipts. |
+| [Restaurant Management System](projects/restaurant-management/) | Python · SQLite | Menu, tables, orders, billing, and saved records. |
+| [Order Taking System](projects/order-taking/) | Python | Customer orders, order items, fulfilment flow, and receipts. |
+| [Expense Tracker](projects/expense-tracker/) | Python · SQLite | Record expenses, browse transactions, and view category totals. |
+| [Student Record Manager](projects/student-record-manager/) | Java | Add, search, list, and summarize student records with CSV storage. |
+| [Developer Portfolio Website](projects/portfolio-site/) | HTML · CSS · JavaScript | Responsive personal site with project cards and mobile navigation. |
 
-Each project folder includes source code and setup notes. The Unity projects provide gameplay foundations that need Unity scenes, prefabs, art assets, and playtesting to become complete packaged games.
+> These repositories showcase source code and project foundations. Unity projects may require additional scenes, prefabs, assets, and playtesting to become complete playable releases.
 
-## Engineering Interests
+## What I'm Working On
 
-- **Game Development:** Gameplay systems, interactive mechanics, and Unity development.
-- **Application Development:** Building practical software for structured workflows.
-- **Programming:** C#, Java, C++, Python, object-oriented programming, and problem-solving.
-- **Software Engineering:** Writing maintainable code and improving project structure.
+- Improving gameplay systems and expanding my Unity projects.
+- Building useful desktop and command-line applications.
+- Practising JavaScript, HTML, and CSS through web projects.
+- Strengthening data structures, OOP, and software design fundamentals.
 
-## GitHub Overview
+## GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MAAK456&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAAK456&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used languages" />
-</p>
+<div align="center">
+
+![Aarish's GitHub stats](https://github-readme-stats.vercel.app/api?username=MAAK456&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MAAK456&layout=compact&hide_border=true&theme=tokyonight)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=MAAK456&theme=tokyonight&hide_border=true)](https://github.com/MAAK456)
+
+</div>
+
+## Connect
+
+- GitHub: [@MAAK456](https://github.com/MAAK456)
 
 ---
 
-<p align="center">
-  <i>Building, experimenting, and shipping—one project at a time.</i>
-</p>
+<div align="center">
+
+*Learning through building. Improving with every commit.*
+
+</div>
