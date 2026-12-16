@@ -54,6 +54,9 @@ I enjoy learning by building — from gameplay mechanics to tools that solve eve
 | --- | --- | --- |
 | [Match-3 Puzzle Game](projects/match3/) | Unity · C# | Match detection, board logic, scoring, and puzzle mechanics. |
 | [Cat Escape](projects/cat-escape/) | Unity · C# | 2D character movement, jumping, hazards, and level-exit logic. |
+| [Neon Dash — Endless Runner](projects/endless-runner/) | Unity · C# | Jump controls, obstacle spawning, collision handling, and survival scoring. |
+| [Space Shooter](projects/space-shooter/) | Unity · C# | Player movement, projectile firing, enemy spawning, lives, and score tracking. |
+| [Brick Breaker](projects/brick-breaker/) | Unity · C# | Paddle controls, ball physics, destructible bricks, scoring, and lives. |
 
 ### 🛠️ Software & Applications
 
@@ -65,7 +68,7 @@ I enjoy learning by building — from gameplay mechanics to tools that solve eve
 | [Student Record Manager](projects/student-record-manager/) | Java | Add, search, list, and summarize student records with CSV storage. |
 | [Developer Portfolio Website](projects/portfolio-site/) | HTML · CSS · JavaScript | Responsive personal site with project cards and mobile navigation. |
 
-> These repositories showcase source code and project foundations. Unity projects may require additional scenes, prefabs, assets, and playtesting to become complete playable releases.
+> These Unity folders contain playable-system foundations and setup instructions, not complete packaged games. Scenes, prefabs, sprites, UI, audio, balancing, and playtesting still need to be added in the Unity Editor.
 
 ## What I'm Working On
 
