@@ -8,10 +8,10 @@
 
 # Hi, I'm Aarish 👋
 
-### Software Developer · Unity Game Developer · Computer Science Student
+### Software Developer · 2D & 3D Unity Game Developer · Computer Science Student
 
-I build practical applications and interactive game experiences with **C#, Unity, Java, C++, and Python**.  
-I enjoy learning by building — from gameplay mechanics to tools that solve everyday problems.
+I build practical software and immersive game experiences with **Unity, C#, Java, C++, and Python**.  
+My strongest interest is game development, especially creating **3D games in Unity**, designing gameplay systems, and bringing interactive ideas to life.
 
 [![GitHub](https://img.shields.io/badge/GitHub-MAAK456-181717?style=for-the-badge&logo=github)](https://github.com/MAAK456)
 
@@ -21,10 +21,11 @@ I enjoy learning by building — from gameplay mechanics to tools that solve eve
 
 ## About Me
 
-- 🎮 Developing 2D game ideas and gameplay systems with **Unity and C#**.
-- 💻 Building applications such as restaurant workflows, order systems, and student record tools.
-- 🧠 Interested in object-oriented programming, problem-solving, and software engineering.
-- 🌱 Expanding my skills in web development and writing cleaner, more maintainable code.
+- 🎮 Confident in building **3D games with Unity and C#**, alongside 2D gameplay projects.
+- 🕹️ Interested in gameplay programming, player controls, game mechanics, physics, level systems, and interactive experiences.
+- 💻 Building practical applications such as restaurant management, order processing, and student record systems.
+- 🧠 Strengthening my computer science foundations through **Data Structures & Algorithms, Computer Networks, Object-Oriented Programming, and problem-solving**.
+- 🌱 Always learning new tools and improving code quality, software design, and development workflows.
 
 ## Languages & Technologies
 
@@ -45,6 +46,13 @@ I enjoy learning by building — from gameplay mechanics to tools that solve eve
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
+
+## Computer Science Foundations
+
+- **Data Structures & Algorithms** — currently learning core data structures, algorithmic thinking, and problem-solving.
+- **Computer Networks** — currently studying networking concepts, protocols, and communication fundamentals.
+- **Object-Oriented Programming** — applying OOP concepts across C#, Java, and C++ projects.
+- **Database Fundamentals** — working with SQL and SQLite in application projects.
 
 ## Featured Projects
 
@@ -68,14 +76,15 @@ I enjoy learning by building — from gameplay mechanics to tools that solve eve
 | [Student Record Manager](projects/student-record-manager/) | Java | Add, search, list, and summarize student records with CSV storage. |
 | [Developer Portfolio Website](projects/portfolio-site/) | HTML · CSS · JavaScript | Responsive personal site with project cards and mobile navigation. |
 
-> These Unity folders contain playable-system foundations and setup instructions, not complete packaged games. Scenes, prefabs, sprites, UI, audio, balancing, and playtesting still need to be added in the Unity Editor.
+> The listed Unity repositories showcase gameplay systems and project foundations. Individual Unity projects may still need additional scenes, assets, UI, audio, balancing, and playtesting before they are complete packaged games.
 
 ## What I'm Working On
 
-- Improving gameplay systems and expanding my Unity projects.
-- Building useful desktop and command-line applications.
-- Practising JavaScript, HTML, and CSS through web projects.
-- Strengthening data structures, OOP, and software design fundamentals.
+- Expanding my Unity game development skills, especially 3D gameplay and interactive systems.
+- Building useful applications with C#, Java, C++, and Python.
+- Practising Data Structures & Algorithms and strengthening problem-solving skills.
+- Learning Computer Networks and deepening my understanding of core computer science concepts.
+- Improving software design, code quality, and development workflows.
 
 ## GitHub Activity
 
